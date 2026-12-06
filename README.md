@@ -1,29 +1,21 @@
 # Dotfiles
 
-Personal macOS dotfiles managed with GNU Stow.
+Personal WSL dotfiles managed with GNU Stow. The [main branch](https://github.com/abdn-hyd/dotfiles/tree/main) contains the macOS configuration.
 
-## Managed Configs
+## WSL Configs
 
-- `tmux`: terminal multiplexer configuration
-- `zsh`: shell configuration
-- `lazyvim`: Neovim configuration based on LazyVim
-- `aerospace`: AeroSpace window manager configuration
-- `kitty`: Kitty terminal configuration
+- `tmux` — terminal multiplexer configuration
+- `lazyvim` — Neovim configuration based on LazyVim
 
 ## Usage
 
-Run Stow from the repository root. Package names should match the actual top-level
-directory names in this repository.
+From `~/dotfiles` on the `wsl` branch, run
 
 ```sh
-stow tmux
-stow zsh
-stow lazyvim
-stow aerospace
-stow kitty
+stow tmux lazyvim
 ```
 
-Remove a package with:
+To remove a package's symlinks, run
 
 ```sh
 stow -D <package>
