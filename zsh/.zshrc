@@ -93,7 +93,11 @@ alias ll="ls -l"
 alias la="ls -la"
 alias lg="lazygit"
 alias f="fastfetch"
-alias sz="source $HOME/.zshrc"
+alias sz="exec zsh"
+alias gh="cd $HOME"
+alias tl="tmux ls"
+alias ta="tmux attach -t"
+alias td="tmux detach"
 if command -v eza >/dev/null 2>&1; then
   alias ls="eza --icons=always"
 fi

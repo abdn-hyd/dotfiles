@@ -29,6 +29,8 @@ return {
         ["markdown"] = { "prettier", "markdownlint-cli2", "markdown-toc" },
         ["markdown.mdx"] = { "prettier", "markdownlint-cli2", "markdown-toc" },
         ["python"] = { "ruff_format", "ruff_fix" },
+        ["json"] = { "prettier" },
+        ["jsonc"] = { "prettier" },
         ["sh"] = { "shfmt" },
         ["bash"] = { "shfmt" },
       },

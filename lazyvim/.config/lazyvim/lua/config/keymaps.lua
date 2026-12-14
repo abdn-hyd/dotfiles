@@ -25,22 +25,12 @@ keymap.set("n", "<leader>ds", ":CleanDSStoreFiles<CR>", { noremap = true, desc =
 keymap.set("n", "<leader>sm", ":MaximizerToggle<CR>", { noremap = true, silent = true, desc = "window maximization" }) -- toggle split window maximization
 
 -- Snacks picker
-keymap.set(
-  "n",
-  "<leader>fs",
-  function()
-    Snacks.picker.grep({ hidden = true })
-  end,
-  { noremap = true, silent = true, desc = "find string in current_dir" }
-) -- find string in current working directory as you type
-keymap.set(
-  { "n", "x" },
-  "<leader>fw",
-  function()
-    Snacks.picker.grep_word({ hidden = true })
-  end,
-  { noremap = true, silent = true, desc = "find string under cursor" }
-) -- find string under cursor in current working directory
+keymap.set("n", "<leader>fs", function()
+  Snacks.picker.grep({ hidden = true })
+end, { noremap = true, silent = true, desc = "find string in current_dir" }) -- find string in current working directory as you type
+keymap.set({ "n", "x" }, "<leader>fw", function()
+  Snacks.picker.grep_word({ hidden = true })
+end, { noremap = true, silent = true, desc = "find string under cursor" }) -- find string under cursor in current working directory
 
 -- lazygit
 vim.keymap.set(
